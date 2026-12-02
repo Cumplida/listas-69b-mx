@@ -186,7 +186,7 @@ async function revisar(ev) {
     const extra = [];
     if (res.repetidos) extra.push(res.repetidos === 1 ? 'un RFC repetido se contó una vez' : `${miles(res.repetidos)} RFC repetidos se contaron una vez`);
     if (res.genericos.length) extra.push(`no se cruzan los RFC genéricos ${res.genericos.join(' y ')}`);
-    salida.append(el('p', 'detalle', `Corte del SAT: ${fechaLarga(estado.d69b.fecha_de_corte)}.${extra.length ? ' ' + extra.join('; ') + '.' : ''}`));
+    salida.append(el('p', 'detalle', `Corte del SAT: ${fechaLarga(estado.d69b.fecha_de_corte)}.${extra.length ? ' ' + (extra.join('; ').charAt(0).toUpperCase() + extra.join('; ').slice(1)) + '.' : ''}`));
     if (n) {
       const ul = el('ul', 'conteos');
       for (const [s, k] of Object.entries(res.porSituacion)) ul.append(el('li', '', `${s}: ${miles(k)}`));
