@@ -1,0 +1,106 @@
+{
+  "69-b": [
+    {
+      "corte": "2025-12-31",
+      "descargado_el": "2026-12-01",
+      "sha256": "54b95d41c9ca0ea1296f2885d1234e58a562620e76ac2437d2521fc2bbf36685",
+      "registros": 14234,
+      "por_situacion": {
+        "Definitivo": 11270,
+        "Sentencia Favorable": 1638,
+        "Presunto": 986,
+        "Desvirtuado": 340
+      },
+      "nota": "Primer corte de este repositorio."
+    },
+    {
+      "corte": "2026-10-31",
+      "descargado_el": "2026-12-01",
+      "sha256": "475c99628d90183f76575e0c9c31f198420f570359a1b1df871d465054da1eae",
+      "registros": 15126,
+      "por_situacion": {
+        "Definitivo": 12290,
+        "Sentencia Favorable": 1667,
+        "Presunto": 829,
+        "Desvirtuado": 340
+      },
+      "corte_anterior": "2025-12-31",
+      "altas": 893,
+      "bajas": 1,
+      "cambios_de_situacion": 909,
+      "archivo": "historial/69-b/2026-10-31.json"
+    }
+  ],
+  "69": {
+    "firmes": [
+      {
+        "fecha_del_archivo": "2026-11-26",
+        "descargado_el": "2026-12-01",
+        "sha256": "f97f458d18789f1d621472a1ccd9e0f86ed07e6f9dbc8d9df9fb7385b9106592",
+        "filas": 261097,
+        "rfc_distintos": 261097,
+        "nota": "Primera versión en este repositorio."
+      }
+    ],
+    "exigibles": [
+      {
+        "fecha_del_archivo": "2026-11-26",
+        "descargado_el": "2026-12-01",
+        "sha256": "33c456af6b49dfa357444a84aecff623ce04e717ebcd971fe954cd3963ae3a4c",
+        "filas": 3891,
+        "rfc_distintos": 3891,
+        "nota": "Primera versión en este repositorio."
+      }
+    ],
+    "no_localizados": [
+      {
+        "fecha_del_archivo": "2026-11-26",
+        "descargado_el": "2026-12-01",
+        "sha256": "1d144cf7a1a3f5e54b7dd33408921355b53f20fa2880b2ba2cba762487bfd5eb",
+        "filas": 53369,
+        "rfc_distintos": 53369,
+        "nota": "Primera versión en este repositorio."
+      }
+    ],
+    "sentencias": [
+      {
+        "fecha_del_archivo": "2026-11-04",
+        "descargado_el": "2026-12-01",
+        "sha256": "c77dc803c83abea66d7d6b2e9c7d1d537d0785f19fddafe33ae95579cff529c4",
+        "filas": 611,
+        "rfc_distintos": 573,
+        "nota": "Primera versión en este repositorio."
+      }
+    ],
+    "cancelados": [
+      {
+        "fecha_del_archivo": "2026-11-26",
+        "descargado_el": "2026-12-01",
+        "sha256": "e29d4f91c0766234b9489bf235412a5cf6e819acf95ee7207613d24372103669",
+        "filas": 185314,
+        "rfc_distintos": 182769,
+        "nota": "Primera versión en este repositorio."
+      }
+    ],
+    "entes_omisos": [
+      {
+        "fecha_del_archivo": "2026-11-18",
+        "descargado_el": "2026-12-01",
+        "sha256": "18eeabb0b8e389ca8938bb368550504355062b6178ebfead700854d1a567ac6d",
+        "filas": 4088,
+        "rfc_distintos": 592,
+        "nota": "Primera versión en este repositorio."
+      }
+    ],
+    "csd_sin_efectos": [
+      {
+        "fecha_del_archivo": "2026-11-18",
+        "descargado_el": "2026-12-01",
+        "sha256": "22fe4e4c787a9c87badf7e98844d00669fa80e58bbb37f160730aef1bc445e25",
+        "filas": 60581,
+        "rfc_distintos": 59863,
+        "nota": "Primera versión en este repositorio."
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+name: Pruebas
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  javascript:
+    name: JavaScript (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [18, 20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Batería compartida (casos.json)
+        working-directory: js
+        run: node --test
+      - name: Línea de comandos contra los datos publicados en el repositorio
+        run: printf 'RFC\nXAXX010101000\nEJE010101AB1\n' | node js/bin/cli.js -
+      - name: El paquete se arma
+        working-directory: js
+        run: npm pack --dry-run
+
+  python:
+    name: Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.12", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Batería compartida (casos.json)
+        working-directory: python
+        run: python -m unittest discover -s tests -v
+      - name: Normalizador de los archivos del SAT
+        run: python -m unittest discover -s herramientas -v
+
+  datos:
+    name: Datos y copias al día
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: docs/lib y licencias iguales a su origen
+        run: python3 herramientas/sincronizar.py --revisar
+      - name: docs/datos y el README salen de datos/
+        run: python3 herramientas/actualizar.py --revisar

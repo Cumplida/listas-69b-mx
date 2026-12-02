@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Si usa estos datos, cítelos como se indica aquí, con la fecha de corte que usó. Autor de la normalización: Cumplida; fuente de los datos: SAT."
+title: "listas-69b-mx: listados de los artículos 69-B y 69 del CFF publicados por el SAT, normalizados y con historial"
+abstract: "Listados de contribuyentes de los artículos 69-B (operaciones inexistentes: presuntos, definitivos, desvirtuados y sentencias favorables) y 69 del Código Fiscal de la Federación que publica el Servicio de Administración Tributaria como datos abiertos, normalizados a JSON y CSV con su fuente, su fecha de corte y su historial; con una herramienta en línea y bibliotecas para cruzar una lista de RFC."
+type: dataset
+authors:
+  - name: "Cumplida"
+    website: "https://cumplida.com"
+    email: "hola@cumplida.com"
+    city: "Zapopan"
+    region: "Jalisco"
+    country: "MX"
+version: "0.1.0"
+date-released: "2026-12-01"
+license: CC-BY-4.0
+repository-code: "https://github.com/Cumplida/listas-69b-mx"
+url: "https://cumplida.github.io/listas-69b-mx/"
+references:
+  - type: data
+    title: "Contribuyentes publicados (datos abiertos)"
+    authors:
+      - name: "Servicio de Administración Tributaria"
+    url: "https://www.sat.gob.mx/minisitio/DatosAbiertos/contribuyentes_publicados.html"
+keywords:
+  - "69-B"
+  - "EFOS"
+  - "SAT"
+  - "RFC"
+  - "México"
+  - "datos abiertos"
+  - "operaciones inexistentes"

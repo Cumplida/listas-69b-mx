@@ -1,0 +1,113 @@
+{
+  "pagina": {
+    "url": "https://www.sat.gob.mx/minisitio/DatosAbiertos/contribuyentes_publicados.html",
+    "consultada_el": "2026-12-01",
+    "fecha_declarada_69": "2026-10-01",
+    "fecha_declarada_69b": "2026-10-31"
+  },
+  "69-b": {
+    "url": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGAFF/Listado_completo_69-B.csv",
+    "descargado_el": "2026-12-01",
+    "carga_manual": false,
+    "last_modified": "Wed, 18 Nov 2026 16:20:34 GMT",
+    "etag": "0x8DF458FDFCE1D9B",
+    "fecha_del_archivo": "2026-11-18",
+    "sha256": "475c99628d90183f76575e0c9c31f198420f570359a1b1df871d465054da1eae",
+    "bytes": 4903313,
+    "fecha_de_corte": "2026-10-31",
+    "registros": 15126
+  },
+  "69": {
+    "firmes": {
+      "url": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGR/Firmes.csv",
+      "descargado_el": "2026-12-01",
+      "carga_manual": false,
+      "last_modified": "Thu, 26 Nov 2026 02:34:03 GMT",
+      "etag": "0x8DF4B65BC83436B",
+      "fecha_del_archivo": "2026-11-26",
+      "sha256": "f97f458d18789f1d621472a1ccd9e0f86ed07e6f9dbc8d9df9fb7385b9106592",
+      "bytes": 19867031,
+      "nombre": "Créditos fiscales firmes",
+      "fraccion": "I",
+      "filas": 261097
+    },
+    "exigibles": {
+      "url": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGR/Exigibles.csv",
+      "descargado_el": "2026-12-01",
+      "carga_manual": false,
+      "last_modified": "Thu, 26 Nov 2026 02:33:50 GMT",
+      "etag": "0x8DF4B65B4DC6DE9",
+      "fecha_del_archivo": "2026-11-26",
+      "sha256": "33c456af6b49dfa357444a84aecff623ce04e717ebcd971fe954cd3963ae3a4c",
+      "bytes": 307698,
+      "nombre": "Créditos fiscales exigibles no pagados ni garantizados",
+      "fraccion": "II",
+      "filas": 3891
+    },
+    "no_localizados": {
+      "url": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGR/No_localizados.csv",
+      "descargado_el": "2026-12-01",
+      "carga_manual": false,
+      "last_modified": "Thu, 26 Nov 2026 02:33:49 GMT",
+      "etag": "0x8DF4B65B4177C6A",
+      "fecha_del_archivo": "2026-11-26",
+      "sha256": "1d144cf7a1a3f5e54b7dd33408921355b53f20fa2880b2ba2cba762487bfd5eb",
+      "bytes": 4438883,
+      "nombre": "No localizados",
+      "fraccion": "III",
+      "filas": 53369
+    },
+    "sentencias": {
+      "url": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGR/Sentencias.csv",
+      "descargado_el": "2026-12-01",
+      "carga_manual": false,
+      "last_modified": "Wed, 04 Nov 2026 16:36:36 GMT",
+      "etag": "0x8DF3A91CB43E09E",
+      "fecha_del_archivo": "2026-11-04",
+      "sha256": "c77dc803c83abea66d7d6b2e9c7d1d537d0785f19fddafe33ae95579cff529c4",
+      "bytes": 50789,
+      "nombre": "Sentencia condenatoria ejecutoria por delito fiscal",
+      "fraccion": "IV",
+      "filas": 611
+    },
+    "cancelados": {
+      "url": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGR/Cancelados.csv",
+      "descargado_el": "2026-12-01",
+      "carga_manual": false,
+      "last_modified": "Thu, 26 Nov 2026 02:34:00 GMT",
+      "etag": "0x8DF4B65BAD085CB",
+      "fecha_del_archivo": "2026-11-26",
+      "sha256": "e29d4f91c0766234b9489bf235412a5cf6e819acf95ee7207613d24372103669",
+      "bytes": 20674413,
+      "nombre": "Créditos fiscales cancelados",
+      "fraccion": "V",
+      "filas": 185314
+    },
+    "entes_omisos": {
+      "url": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGR/EntespublicosydeGobiernoomisos.csv",
+      "descargado_el": "2026-12-01",
+      "carga_manual": false,
+      "last_modified": "Wed, 18 Nov 2026 16:16:32 GMT",
+      "etag": "0x8DF458F4F4FFEAA",
+      "fecha_del_archivo": "2026-11-18",
+      "sha256": "18eeabb0b8e389ca8938bb368550504355062b6178ebfead700854d1a567ac6d",
+      "bytes": 399129,
+      "nombre": "Entes públicos y de gobierno omisos",
+      "fraccion": "VII",
+      "filas": 4088
+    },
+    "csd_sin_efectos": {
+      "url": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGR/CSDsinefectos.csv",
+      "descargado_el": "2026-12-01",
+      "carga_manual": false,
+      "last_modified": "Wed, 18 Nov 2026 16:16:30 GMT",
+      "etag": "0x8DF458F4E42788D",
+      "fecha_del_archivo": "2026-11-18",
+      "sha256": "22fe4e4c787a9c87badf7e98844d00669fa80e58bbb37f160730aef1bc445e25",
+      "bytes": 5003578,
+      "nombre": "Certificado de sello digital sin efectos",
+      "fraccion": "X",
+      "filas": 60581
+    }
+  }
+}

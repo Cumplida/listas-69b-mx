@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "listas-69b-mx"
+version = "0.1.0"
+description = "Cruza una lista de RFC contra las listas de los artículos 69-B y 69 del CFF que publica el SAT. Sólo biblioteca estándar."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Cumplida", email = "hola@cumplida.com" }]
+requires-python = ">=3.10"
+keywords = ["69-b", "efos", "sat", "rfc", "mexico", "cff", "fiscal"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Natural Language :: Spanish",
+  "Topic :: Office/Business :: Financial :: Accounting",
+]
+
+[project.urls]
+Homepage = "https://cumplida.github.io/listas-69b-mx/"
+Repository = "https://github.com/Cumplida/listas-69b-mx"
+
+[project.scripts]
+listas-69b = "listas_69b.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

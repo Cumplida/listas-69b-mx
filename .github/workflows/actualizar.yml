@@ -1,0 +1,43 @@
+name: Actualizar las listas del SAT
+
+# Cada lunes descarga los archivos de datos abiertos del SAT, los normaliza y, si hay un corte o un archivo nuevo, lo
+# guarda en datos/, docs/datos/ e historial/. Si el formato cambió, el flujo falla y no escribe nada.
+on:
+  schedule:
+    - cron: "17 14 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Descargar y normalizar
+        run: python3 herramientas/actualizar.py
+      - name: Pruebas
+        run: |
+          python3 herramientas/actualizar.py --revisar
+          python -m unittest discover -s herramientas
+          (cd python && python -m unittest discover -s tests)
+          (cd js && node --test)
+      - name: Guardar el corte
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then echo "Sin cambios en la fuente."; exit 0; fi
+          corte=$(python3 -c "import json;print(json.load(open('datos/69-b.json'))['fecha_de_corte'])")
+          git add -A datos docs/datos historial README.md
+          git -c user.name=Cumplida -c user.email=hola@cumplida.com commit -m "datos: listas del SAT, corte del 69-B al ${corte} (descarga del $(TZ=America/Mexico_City date +%F))"
+          git push
