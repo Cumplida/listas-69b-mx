@@ -5,6 +5,10 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); v
 
 ## Sin publicar
 
+### Corregido
+
+- La copia de `dias-habiles-fiscales` de la herramienta en línea (`docs/lib/`) se actualiza: la prórroga al día hábil siguiente está en el **quinto** párrafo del artículo 12 del CFF, no en el sexto.
+
 ## [0.1.0] — 2026-12-01
 
 Primera versión.

@@ -213,7 +213,7 @@ export function plazoDesdeNotificacion(fechaDeNotificacion, dias, opciones) {
 
 /**
  * Vencimiento de un plazo que termina en una fecha determinada (por ejemplo, «a más tardar el día 17»):
- * si ese día es inhábil, se prorroga al siguiente día hábil (CFF, artículo 12, sexto párrafo).
+ * si ese día es inhábil, se prorroga al siguiente día hábil (CFF, artículo 12, quinto párrafo).
  * Con `pagoEnBanco`, también se prorroga cuando es viernes (mismo párrafo).
  * @param {string} fecha AAAA-MM-DD
  * @param {import('./index').Opciones & {pagoEnBanco?: boolean}} [opciones]
@@ -225,7 +225,7 @@ export function vencimientoEnFecha(fecha, opciones = {}) {
   const avisos = [];
   let inicio = d;
   if (opciones.pagoEnBanco && diaDeLaSemana(d) === 5) {
-    saltados.push({ fecha, motivos: [{ tipo: 'viernes_pago_en_banco', descripcion: 'Viernes, último día para pagar en una institución de crédito autorizada', fundamento: 'Código Fiscal de la Federación, artículo 12, sexto párrafo' }] });
+    saltados.push({ fecha, motivos: [{ tipo: 'viernes_pago_en_banco', descripcion: 'Viernes, último día para pagar en una institución de crédito autorizada', fundamento: 'Código Fiscal de la Federación, artículo 12, quinto párrafo' }] });
     inicio = d + 1;
   }
   const v = siguienteHabil(inicio, op, saltados, avisos);
@@ -236,14 +236,14 @@ export function vencimientoEnFecha(fecha, opciones = {}) {
     prorrogado: v !== d,
     inhabilesSaltados: saltados,
     avisos: unicos(avisos),
-    fundamento: 'CFF, artículo 12, sexto párrafo',
+    fundamento: 'CFF, artículo 12, quinto párrafo',
   };
 }
 
 /**
  * Vencimiento de un plazo fijado por meses (o por años: 12, 24… meses). Concluye el mismo día del mes posterior;
  * si ese día no existe en el mes, el primer día hábil del mes siguiente; si cae en inhábil, el siguiente hábil
- * (CFF, artículo 12, cuarto y sexto párrafos).
+ * (CFF, artículo 12, cuarto y quinto párrafos).
  * @param {string} desde AAAA-MM-DD
  * @param {number} meses entero positivo
  * @param {import('./index').Opciones} [opciones]
@@ -266,7 +266,7 @@ export function vencimientoPorMeses(desde, meses, opciones = {}) {
     nota = `El día ${d} no existe en el mes en que concluiría; el término es el primer día hábil del mes siguiente (CFF, artículo 12, cuarto párrafo).`;
   }
   const r = vencimientoEnFecha(base, { ...opciones, pagoEnBanco: false });
-  return { ...r, desde, meses, fecha: base, avisos: nota ? unicos([nota, ...r.avisos]) : r.avisos, fundamento: 'CFF, artículo 12, cuarto y sexto párrafos' };
+  return { ...r, desde, meses, fecha: base, avisos: nota ? unicos([nota, ...r.avisos]) : r.avisos, fundamento: 'CFF, artículo 12, cuarto y quinto párrafos' };
 }
 
 /**
