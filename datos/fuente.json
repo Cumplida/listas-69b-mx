@@ -1,13 +1,13 @@
 {
   "pagina": {
     "url": "https://www.sat.gob.mx/minisitio/DatosAbiertos/contribuyentes_publicados.html",
-    "consultada_el": "2026-12-01",
+    "consultada_el": "2026-12-07",
     "fecha_declarada_69": "2026-10-01",
     "fecha_declarada_69b": "2026-10-31"
   },
   "69-b": {
     "url": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGAFF/Listado_completo_69-B.csv",
-    "descargado_el": "2026-12-01",
+    "descargado_el": "2026-12-07",
     "carga_manual": false,
     "last_modified": "Wed, 18 Nov 2026 16:20:34 GMT",
     "etag": "0x8DF458FDFCE1D9B",
@@ -20,16 +20,16 @@
   "69": {
     "firmes": {
       "url": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGR/Firmes.csv",
-      "descargado_el": "2026-12-01",
+      "descargado_el": "2026-12-07",
       "carga_manual": false,
-      "last_modified": "Thu, 26 Nov 2026 02:34:03 GMT",
-      "etag": "0x8DF4B65BC83436B",
-      "fecha_del_archivo": "2026-11-26",
-      "sha256": "f97f458d18789f1d621472a1ccd9e0f86ed07e6f9dbc8d9df9fb7385b9106592",
-      "bytes": 19867031,
+      "last_modified": "Thu, 03 Dec 2026 15:47:42 GMT",
+      "etag": "0x8DF5154C473C2D1",
+      "fecha_del_archivo": "2026-12-03",
+      "sha256": "ef302284ed8153855c4cb2e3b87a59a549a8140e6f4378683340f35fe92196cf",
+      "bytes": 19866518,
       "nombre": "Créditos fiscales firmes",
       "fraccion": "I",
-      "filas": 261097
+      "filas": 261092
     },
     "exigibles": {
       "url": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGR/Exigibles.csv",
@@ -46,16 +46,16 @@
     },
     "no_localizados": {
       "url": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGR/No_localizados.csv",
-      "descargado_el": "2026-12-01",
+      "descargado_el": "2026-12-07",
       "carga_manual": false,
-      "last_modified": "Thu, 26 Nov 2026 02:33:49 GMT",
-      "etag": "0x8DF4B65B4177C6A",
-      "fecha_del_archivo": "2026-11-26",
-      "sha256": "1d144cf7a1a3f5e54b7dd33408921355b53f20fa2880b2ba2cba762487bfd5eb",
-      "bytes": 4438883,
+      "last_modified": "Thu, 03 Dec 2026 15:47:38 GMT",
+      "etag": "0x8DF5154C1D0A0B8",
+      "fecha_del_archivo": "2026-12-03",
+      "sha256": "6d7ccab147434a5e0308e5757af7d9f27625481da28b68d93587e647598d850d",
+      "bytes": 4438283,
       "nombre": "No localizados",
       "fraccion": "III",
-      "filas": 53369
+      "filas": 53362
     },
     "sentencias": {
       "url": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGR/Sentencias.csv",
@@ -72,16 +72,16 @@
     },
     "cancelados": {
       "url": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGR/Cancelados.csv",
-      "descargado_el": "2026-12-01",
+      "descargado_el": "2026-12-07",
       "carga_manual": false,
-      "last_modified": "Thu, 26 Nov 2026 02:34:00 GMT",
-      "etag": "0x8DF4B65BAD085CB",
-      "fecha_del_archivo": "2026-11-26",
-      "sha256": "e29d4f91c0766234b9489bf235412a5cf6e819acf95ee7207613d24372103669",
-      "bytes": 20674413,
+      "last_modified": "Thu, 03 Dec 2026 15:47:36 GMT",
+      "etag": "0x8DF5154C0CDF754",
+      "fecha_del_archivo": "2026-12-03",
+      "sha256": "d75fc6341c4c1a54d7c9ac2ea72611384e9abdc4fb4d3401b0d6b634537b5cd0",
+      "bytes": 20673969,
       "nombre": "Créditos fiscales cancelados",
       "fraccion": "V",
-      "filas": 185314
+      "filas": 185310
     },
     "entes_omisos": {
       "url": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGR/EntespublicosydeGobiernoomisos.csv",

@@ -57,11 +57,11 @@ Corte del SAT: **31 de octubre de 2026** (descargado el 1 de diciembre de 2026).
 | 69-B | Desvirtuado | 340 |
 | 69-B | Sentencia Favorable | 1,667 |
 | 69-B | **Total** | **15,126** |
-| 69, fracción I | Créditos fiscales firmes (archivo del 26 de noviembre de 2026) | 261,097 |
+| 69, fracción I | Créditos fiscales firmes (archivo del 3 de diciembre de 2026) | 261,092 |
 | 69, fracción II | Créditos fiscales exigibles no pagados ni garantizados (archivo del 26 de noviembre de 2026) | 3,891 |
-| 69, fracción III | No localizados (archivo del 26 de noviembre de 2026) | 53,369 |
+| 69, fracción III | No localizados (archivo del 3 de diciembre de 2026) | 53,362 |
 | 69, fracción IV | Sentencia condenatoria ejecutoria por delito fiscal (archivo del 4 de noviembre de 2026) | 611 |
-| 69, fracción V | Créditos fiscales cancelados (archivo del 26 de noviembre de 2026) | 185,314 |
+| 69, fracción V | Créditos fiscales cancelados (archivo del 3 de diciembre de 2026) | 185,310 |
 | 69, fracción VII | Entes públicos y de gobierno omisos (archivo del 18 de noviembre de 2026) | 4,088 |
 | 69, fracción X | Certificado de sello digital sin efectos (archivo del 18 de noviembre de 2026) | 60,581 |
 <!-- /datos:resumen -->

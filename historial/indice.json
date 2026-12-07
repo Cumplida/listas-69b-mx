@@ -40,6 +40,16 @@
         "filas": 261097,
         "rfc_distintos": 261097,
         "nota": "Primera versión en este repositorio."
+      },
+      {
+        "fecha_del_archivo": "2026-12-03",
+        "descargado_el": "2026-12-07",
+        "sha256": "ef302284ed8153855c4cb2e3b87a59a549a8140e6f4378683340f35fe92196cf",
+        "filas": 261092,
+        "rfc_distintos": 261092,
+        "rfc_que_entraron": 0,
+        "rfc_que_salieron": 5,
+        "archivo": "historial/69/firmes/2026-12-03.json"
       }
     ],
     "exigibles": [
@@ -60,6 +70,16 @@
         "filas": 53369,
         "rfc_distintos": 53369,
         "nota": "Primera versión en este repositorio."
+      },
+      {
+        "fecha_del_archivo": "2026-12-03",
+        "descargado_el": "2026-12-07",
+        "sha256": "6d7ccab147434a5e0308e5757af7d9f27625481da28b68d93587e647598d850d",
+        "filas": 53362,
+        "rfc_distintos": 53362,
+        "rfc_que_entraron": 0,
+        "rfc_que_salieron": 7,
+        "archivo": "historial/69/no_localizados/2026-12-03.json"
       }
     ],
     "sentencias": [
@@ -80,6 +100,16 @@
         "filas": 185314,
         "rfc_distintos": 182769,
         "nota": "Primera versión en este repositorio."
+      },
+      {
+        "fecha_del_archivo": "2026-12-03",
+        "descargado_el": "2026-12-07",
+        "sha256": "d75fc6341c4c1a54d7c9ac2ea72611384e9abdc4fb4d3401b0d6b634537b5cd0",
+        "filas": 185310,
+        "rfc_distintos": 182765,
+        "rfc_que_entraron": 0,
+        "rfc_que_salieron": 4,
+        "archivo": "historial/69/cancelados/2026-12-03.json"
       }
     ],
     "entes_omisos": [
